@@ -1,6 +1,9 @@
 using UnityEngine;
 
-public class CoinData : MonoBehaviour
+namespace Methods
 {
-    public int value;
+    public class CoinData : MonoBehaviour
+    {
+        public int value = 1;
+    }
 }
